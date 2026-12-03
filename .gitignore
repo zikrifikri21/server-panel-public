@@ -1,0 +1,32 @@
+# Rust
+/target
+
+# Node and Vite
+/node_modules
+/.vite
+
+# Vite build output and dev server hot file
+/public/build
+/public/hot
+
+# Vite SSR bundle
+/bootstrap/ssr
+
+# Local environment
+.env
+/.cargo/config.local.toml
+
+# Runtime state: database, WhatsApp session, notification targets, logs (never commit: holds secrets and server names)
+/storage/app/*
+!/storage/app/.gitignore
+/storage/logs/*
+!/storage/logs/.gitignore
+
+# Left over in a folder that also had the PHP branch checked out (holds the old .env backups, database, logs)
+/vendor
+/serverpanel
+/database/*.sqlite
+/.env.*
+!/.env.example
+/auth.json
+/graphify-out
