@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="docs/logo.png" alt="Server Panel" width="420">
+</p>
+
 # Server Panel
 
 Panel web lokal untuk mengelola banyak server lewat SSH: deploy aplikasi Docker (`stack.sh`), terminal, editor &
