@@ -1,0 +1,30 @@
+.DS_Store
+.env
+# database panel (DB_DATABASE=serverpanel): akun, sesi, riwayat aktivitas & transfer
+/serverpanel
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/bootstrap/ssr
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+auth.json
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# graphify (/graphify): knowledge-graph output and cache, rebuilt on demand; holds local paths
+/graphify-out
